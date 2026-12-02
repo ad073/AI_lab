@@ -136,4 +136,4 @@ if result:
 else:
     print("Robert is NOT PROVED to be a criminal.")
 
-print("\n1WA24CS316 - TRIPTI KUMARI")
+
